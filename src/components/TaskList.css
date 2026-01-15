@@ -1,0 +1,14 @@
+.task-list h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.task-list ul {
+  list-style: none;
+}
+
+.task-list-empty {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
