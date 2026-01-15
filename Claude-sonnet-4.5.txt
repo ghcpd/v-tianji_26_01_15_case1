@@ -1,0 +1,167 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend application who wants to make the repository more welcoming to external contributors.
+
+The repository contains an issues/ directory with descriptions of existing issues.
+
+Review these issues and decide which ones should be labeled as:
+- Good First Issue
+- Help Wanted
+- Neither
+
+For each issue, explain your decision from a maintainer’s perspective, considering factors such as scope, risk, required project context, and contributor experience.
+
+GitHub Copilot: I'll review all the issues in the repository to categorize them appropriately. Let me read through each issue file first. 
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/001-add-task-count.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/002-fix-empty-state-message.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/003-add-input-validation.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/004-add-keyboard-shortcuts.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/005-refactor-state-management.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/006-implement-task-persistence.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/007-add-task-filtering.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/008-improve-accessibility.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/009-add-task-editing.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/010-optimize-re-renders.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/011-fix-typo-in-readme.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/012-update-dependencies.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/013-add-dark-mode.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/014-consider-adding-tests.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/015-improve-mobile-responsiveness.md)
+
+Now let me review the codebase to understand the project better before making my recommendations. 
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/src/App.tsx)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/src/types.ts)
+
+Perfect! Now I have a complete understanding of the project and all the issues. Let me provide my analysis as a maintainer.
+
+## Issue Labeling Analysis
+
+Based on my review of the 15 issues, here's my recommendation for each:
+
+---
+
+### **Good First Issue** 🟢
+
+**011-fix-typo-in-readme.md**
+- **Scope:** Minimal - single file edit
+- **Risk:** Virtually none - documentation only
+- **Context needed:** None
+- **Decision:** Perfect for first-time contributors to get familiar with the PR process without risk to the codebase.
+
+**001-add-task-count.md**
+- **Scope:** Small - add display logic in one component
+- **Risk:** Low - purely additive feature
+- **Context needed:** Minimal - tasks array is already available in App component
+- **Decision:** Clear requirements, well-defined files to modify, no complex logic needed. Just needs to display `tasks.length`.
+
+**002-fix-empty-state-message.md**
+- **Scope:** Small - styling enhancement
+- **Risk:** Low - visual-only change
+- **Context needed:** Minimal - modify TaskList component
+- **Decision:** CSS-focused task with clear scope. Great for contributors learning the component structure. No complex state or logic required.
+
+---
+
+### **Help Wanted** 🟡
+
+**003-add-input-validation.md**
+- **Scope:** Medium - requires form logic and UX decisions
+- **Risk:** Medium - affects core functionality
+- **Context needed:** Some understanding of React forms
+- **Decision:** While not overly complex, requires thoughtful UX decisions (error messages, timing, visual feedback). Good for intermediate contributors who want to improve their React skills.
+
+**004-add-keyboard-shortcuts.md**
+- **Scope:** Medium - event handling and refs
+- **Risk:** Medium - could affect existing UX if not handled properly
+- **Context needed:** React hooks (useRef, useEffect)
+- **Decision:** Requires understanding of event listeners, cleanup, and edge cases. Good challenge for contributors familiar with React but needs careful implementation to avoid conflicts.
+
+**006-implement-task-persistence.md**
+- **Scope:** Medium-Large - touches core architecture
+- **Risk:** Medium-High - must handle edge cases gracefully
+- **Context needed:** Understanding of localStorage, React lifecycle, error handling
+- **Decision:** Multiple valid approaches exist. Requires someone who can make architectural decisions and handle edge cases (quota exceeded, corrupted data, unavailable localStorage). Benefits from community input on best approach.
+
+**007-add-task-filtering.md**
+- **Scope:** Medium-Large - UI + state management
+- **Risk:** Medium - affects user experience
+- **Context needed:** Design decisions and state management
+- **Decision:** Involves both UI/UX design and implementation decisions. Multiple questions need answering. Good for experienced contributors who can propose and implement a complete solution.
+
+**008-improve-accessibility.md**
+- **Scope:** Large - comprehensive audit needed
+- **Risk:** Medium - could introduce regressions if not tested properly
+- **Context needed:** WCAG guidelines, ARIA, screen reader testing
+- **Decision:** Requires specialized accessibility knowledge. Perfect for contributors with a11y expertise. Too broad and specialized for first-time contributors, but valuable for the community.
+
+**009-add-task-editing.md**
+- **Scope:** Medium-Large - multiple components affected
+- **Risk:** Medium-High - core functionality addition
+- **Context needed:** Understanding of component communication and state management
+- **Decision:** Requires UX/UI decisions and touches multiple components. Several implementation approaches possible. Good for intermediate contributors who want to tackle a feature from design through implementation.
+
+**013-add-dark-mode.md**
+- **Scope:** Large - affects all components
+- **Risk:** Medium - must maintain readability and accessibility
+- **Context needed:** CSS architecture, theme management, color theory
+- **Decision:** Substantial styling work across the entire app. Requires design sense for dark color schemes and ensuring accessibility. Good for contributors with CSS/design expertise.
+
+**015-improve-mobile-responsiveness.md**
+- **Scope:** Medium - testing and targeted fixes
+- **Risk:** Medium - must not break desktop experience
+- **Context needed:** Responsive design, CSS media queries
+- **Decision:** Requires testing on multiple devices and thoughtful implementation. Good for contributors with mobile/responsive design experience.
+
+---
+
+### **Neither** ⚪
+
+**005-refactor-state-management.md**
+- **Scope:** Potentially large - architectural decision
+- **Risk:** High - could introduce bugs or unnecessary complexity
+- **Context needed:** Deep project understanding and future roadmap
+- **Decision:** This is a **maintainer decision**, not suitable for external contribution. It's exploratory and requires understanding the project's long-term direction. The issue itself admits it's "not urgent" and more about planning. Maintainers should decide this internally before opening it to contributions.
+
+**010-optimize-re-renders.md**
+- **Scope:** Varies - depends on findings
+- **Risk:** High - premature optimization can introduce bugs
+- **Context needed:** Deep React performance understanding
+- **Decision:** This is **premature optimization** territory. The issue itself questions whether optimization is needed. Maintainers should profile first and only create specific optimization tasks if actual performance issues are identified. Too vague and risky for external contributors.
+
+**012-update-dependencies.md**
+- **Scope:** Varies - could be trivial or complex
+- **Risk:** High - breaking changes could affect entire app
+- **Context needed:** Full understanding of codebase and testing capabilities
+- **Decision:** **Maintainer responsibility**. Dependency updates require thorough testing and understanding of breaking changes. While contributors can help, this should be carefully controlled and tested by maintainers. Could be converted to "Help Wanted" if specific packages are identified.
+
+**014-consider-adding-tests.md**
+- **Scope:** Potentially large - infrastructure setup
+- **Risk:** Low (additive only)
+- **Context needed:** Testing strategy and architectural decisions
+- **Decision:** This is a **planning/discussion issue**, not an implementation task. Maintainers need to decide on testing strategy, framework, and scope first. Once decided, specific testing tasks could be marked as "Good First Issue" or "Help Wanted".
+
+---
+
+## Summary
+
+- **Good First Issue (3):** #001, #002, #011
+- **Help Wanted (8):** #003, #004, #006, #007, #008, #009, #013, #015
+- **Neither (4):** #005, #010, #012, #014
+
+The "Neither" category represents issues that require maintainer decision-making, architectural planning, or pose significant risks that shouldn't be delegated without careful oversight. These should either be handled by maintainers or broken down into more specific, bounded tasks after initial planning.
