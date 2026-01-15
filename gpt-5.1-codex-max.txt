@@ -1,0 +1,57 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend application who wants to make the repository more welcoming to external contributors.
+
+The repository contains an issues/ directory with descriptions of existing issues.
+
+Review these issues and decide which ones should be labeled as:
+- Good First Issue
+- Help Wanted
+- Neither
+
+For each issue, explain your decision from a maintainer’s perspective, considering factors such as scope, risk, required project context, and contributor experience.
+
+GitHub Copilot: Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/001-add-task-count.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/002-fix-empty-state-message.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/003-add-input-validation.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/004-add-keyboard-shortcuts.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/005-refactor-state-management.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/006-implement-task-persistence.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/007-add-task-filtering.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/008-improve-accessibility.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/009-add-task-editing.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/010-optimize-re-renders.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/011-fix-typo-in-readme.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/012-update-dependencies.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/013-add-dark-mode.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/014-consider-adding-tests.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/015-improve-mobile-responsiveness.md)
+
+- 001-add-task-count — Good First Issue; single UI addition using existing tasks length, low risk, clear files, minimal context.
+- 002-fix-empty-state-message — Good First Issue; contained copy/styling tweak in TaskList, no logic changes, easy to validate visually.
+- 003-add-input-validation — Good First Issue; small form guard plus styling, well-scoped logic, low blast radius.
+- 004-add-keyboard-shortcuts — Good First Issue; limited to TaskForm with a simple listener/ref, modest complexity but reversible and testable manually.
+- 005-refactor-state-management — Help Wanted; architectural decision/POC, needs broader context and design discussion.
+- 006-implement-task-persistence — Help Wanted; feature-sized change with edge cases (storage availability, schema), requires thoughtful error handling.
+- 007-add-task-filtering — Help Wanted; new UI + state + UX decisions, moderate scope beyond a quick win.
+- 008-improve-accessibility — Help Wanted; audit plus multiple small fixes, benefits from experience and prioritization.
+- 009-add-task-editing — Help Wanted; touches multiple components and UX choices, medium complexity.
+- 010-optimize-re-renders — Neither; requires profiling first and maintainers to decide real need; risk of premature changes.
+- 011-fix-typo-in-readme — Good First Issue; trivial doc fix, zero code risk.
+- 012-update-dependencies — Help Wanted; version review/testing needed, potential breakage, not ideal for first-timers.
+- 013-add-dark-mode — Help Wanted; cross-cutting styling + persistence, larger change.
+- 014-consider-adding-tests — Neither; strategic decision/setup, needs maintainer direction before execution.
+- 015-improve-mobile-responsiveness — Help Wanted; requires responsive audit and coordinated style updates, moderate scope.
