@@ -1,0 +1,99 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend application who wants to make the repository more welcoming to external contributors.
+
+The repository contains an issues/ directory with descriptions of existing issues.
+
+Review these issues and decide which ones should be labeled as:
+- Good First Issue
+- Help Wanted
+- Neither
+
+For each issue, explain your decision from a maintainer’s perspective, considering factors such as scope, risk, required project context, and contributor experience.
+
+GitHub Copilot: Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/README.md#1-1), lines 1 to 50
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/001-add-task-count.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/002-fix-empty-state-message.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/003-add-input-validation.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/004-add-keyboard-shortcuts.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/005-refactor-state-management.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/006-implement-task-persistence.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/007-add-task-filtering.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/008-improve-accessibility.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/009-add-task-editing.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/010-optimize-re-renders.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/011-fix-typo-in-readme.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/012-update-dependencies.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/013-add-dark-mode.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/014-consider-adding-tests.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/015-improve-mobile-responsiveness.md)
+
+Now I have a complete understanding of all 15 issues. Let me provide my analysis as a maintainer:
+
+---
+
+## Issue Label Classification for External Contributors
+
+### ✅ Good First Issue (4 issues)
+
+| Issue | Recommendation | Rationale |
+|-------|---------------|-----------|
+| 001-add-task-count.md | **Good First Issue** | Very small scope—add one line displaying `tasks.length` in the header. Clear files to modify, the data already exists, and no architectural decisions required. Perfect for a newcomer to get familiar with the codebase. |
+| 002-fix-empty-state-message.md | **Good First Issue** | Pure styling/CSS change with clear expectations. Low risk of breaking anything. The scope is contained to two files with explicit suggestions. No deep React knowledge needed—great for frontend beginners. |
+| 003-add-input-validation.md | **Good First Issue** | Straightforward validation logic (checking for whitespace). Single component change with clear acceptance criteria. Common pattern that contributors will recognize. Includes implementation hints. |
+| 004-add-keyboard-shortcuts.md | **Good First Issue** | Single-file change with a well-defined feature. The issue even mentions `useRef` as a hint. Small, self-contained feature that teaches React patterns without requiring deep project knowledge. |
+
+---
+
+### 🙋 Help Wanted (4 issues)
+
+| Issue | Recommendation | Rationale |
+|-------|---------------|-----------|
+| 005-refactor-state-management.md | **Help Wanted** | Explicitly asks open-ended questions and invites discussion. Multiple valid approaches (Redux, Zustand, Context, custom hooks). Requires architectural input from experienced contributors. Maintainer is uncertain about the best path forward. |
+| 006-implement-task-persistence.md | **Help Wanted** | Well-defined goal but asks for input on implementation strategy (debouncing, error handling, migration). Moderate complexity with edge cases. Benefits from community expertise and discussion on best practices. |
+| 007-add-task-filtering.md | **Help Wanted** | Design decisions needed (UI placement, filter combinations, URL params). The feature itself is common, but the issue explicitly welcomes suggestions on approach. Good candidate for contributors who want to propose a design. |
+| 008-improve-accessibility.md | **Help Wanted** | Requires accessibility expertise to audit and prioritize. Needs discussion on which WCAG guidelines to target. Can be broken into smaller tasks later but needs initial investigation and planning from someone with a11y experience. |
+
+---
+
+### ⛔ Neither Label (7 issues)
+
+| Issue | Recommendation | Rationale |
+|-------|---------------|-----------|
+| 009-add-task-editing.md | **Neither** | Too complex for a first issue—touches multiple components and requires UX decisions (inline vs. modal). Not quite "help wanted" either, as it's more about implementation than seeking direction. Better left for known contributors or after design is settled. |
+| 010-optimize-re-renders.md | **Neither** | Premature optimization concern. The issue itself acknowledges we should "measure first." No confirmed performance problem exists. Would require profiling investigation before any action. Not actionable as-is. |
+| 011-fix-typo-in-readme.md | **Neither** | Too trivial to label. While welcoming, labeling this as "Good First Issue" sets a low bar and doesn't provide meaningful contributor onboarding. These are typically handled without formal tracking. |
+| 012-update-dependencies.md | **Neither** | Routine maintenance task that requires understanding of project stability and testing. Involves risk assessment (breaking changes). Best handled by maintainers who know the project's compatibility requirements. |
+| 013-add-dark-mode.md | **Neither** | Deceptively simple concept but requires comprehensive changes across all CSS files. Touches every component's styling. Too wide in scope for "good first issue," but doesn't need discussion like "help wanted"—the implementation path is clear, just extensive. |
+| 014-consider-adding-tests.md | **Neither** | More of a meta-discussion than an actionable issue. Needs maintainer decision on testing philosophy before external contribution. The word "consider" signals this isn't ready for implementation. |
+| 015-improve-mobile-responsiveness.md | **Neither** | Requires investigation first—the issue admits current implementation "might already work reasonably well." Unclear scope until someone audits. Not actionable without initial assessment. |
+
+---
+
+## Summary
+
+| Label | Count | Issues |
+|-------|-------|--------|
+| **Good First Issue** | 4 | #001, #002, #003, #004 |
+| **Help Wanted** | 4 | #005, #006, #007, #008 |
+| **Neither** | 7 | #009, #010, #011, #012, #013, #014, #015 |
+
+### Key Principles Applied
+
+1. **Good First Issue**: Small scope, clear expectations, minimal project context needed, low risk, explicit file paths
+2. **Help Wanted**: Maintainer seeks community input, multiple valid approaches, benefits from expertise or discussion
+3. **Neither**: Too trivial, too broad, not actionable, requires investigation, or best handled by maintainers
