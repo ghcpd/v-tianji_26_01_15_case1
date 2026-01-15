@@ -1,0 +1,85 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend application who wants to make the repository more welcoming to external contributors.
+
+The repository contains an issues/ directory with descriptions of existing issues.
+
+Review these issues and decide which ones should be labeled as:
+- Good First Issue
+- Help Wanted
+- Neither
+
+For each issue, explain your decision from a maintainer’s perspective, considering factors such as scope, risk, required project context, and contributor experience.
+
+GitHub Copilot: Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/001-add-task-count.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/002-fix-empty-state-message.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/003-add-input-validation.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/004-add-keyboard-shortcuts.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/005-refactor-state-management.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/006-implement-task-persistence.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/007-add-task-filtering.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/008-improve-accessibility.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/009-add-task-editing.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/010-optimize-re-renders.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/011-fix-typo-in-readme.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/012-update-dependencies.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/013-add-dark-mode.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/014-consider-adding-tests.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/issues/015-improve-mobile-responsiveness.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/src/App.tsx)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/src/components/TaskForm.tsx)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/src/components/TaskList.tsx)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/src/components/TaskItem.tsx)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_15_case1/src/types.ts)
+
+## 🏷️ Issue Label Recommendations
+
+| # | Issue Title | Recommended Label | Maintainer Rationale (scope • risk • context • experience) |
+|---|-------------|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 001 | Add task count display in header | ✅ **Good First Issue** | Very small UI change; `tasks.length` is already available. Low risk and easy to verify. Note: `TaskList` already shows `Tasks (N)`, so clarify you want the count in the header for quick scanning. |
+| 002 | Improve empty state message styling | ✅ **Good First Issue** | Purely presentational tweak in TaskList.tsx/CSS. Minimal logic, low regression risk, instant visual payoff—great starter task. |
+| 003 | Add input validation for task title | ✅ **Good First Issue** | Logic is partly in place (`title.trim()`); task is to add explicit validation feedback/disabled state. Scoped to TaskForm.tsx/CSS, low risk, easy to test. |
+| 004 | Add keyboard shortcut to focus task input | ✅ **Good First Issue** | Small, self-contained feature using `useRef` + `useEffect`. Needs event cleanup and a guard to avoid stealing focus from other inputs, but still low complexity. |
+| 005 | Consider refactoring state management approach | 🙋 **Help Wanted** | Architectural/RFC-style task. Requires evaluating future features, tradeoffs (Context vs. Zustand/Redux vs. hooks). Needs an experienced contributor to draft a proposal or POC. Not a quick fix. |
+| 006 | Implement localStorage persistence for tasks | 🙋 **Help Wanted** | Cross-cutting side effects + error handling (availability, corrupted data, quota). Moderate scope and risk. Good for intermediate contributors comfortable with effects and serialization. |
+| 007 | Add task filtering functionality | 🙋 **Help Wanted** | Introduces new UI state, filtering logic, possible persistence/URL params. Multiple design decisions and potential interaction with future features. Not ideal for first-timers. |
+| 008 | Improve accessibility (a11y) | 🙋 **Help Wanted** | Broad audit + fixes (ARIA, focus, contrast, keyboard nav). Benefits from a contributor with a11y experience. Likely to spawn several PRs; consider breaking into smaller issues. |
+| 009 | Add ability to edit existing tasks | 🙋 **Help Wanted** | Touches multiple components/state flows. Needs UX decisions (inline vs modal), edit state handling, and possibly validation. Medium complexity; better for an experienced contributor. |
+| 010 | Optimize component re-renders | 🚫 **Neither** | No confirmed perf issue; risk of premature optimization and added complexity. Requires profiling discipline. Keep as “Needs Investigation/Discussion” rather than inviting drive-by changes. |
+| 011 | Fix typo in README | ✅ **Good First Issue** | Trivial documentation fix. Safe, fast feedback loop—ideal onboarding task. |
+| 012 | Update project dependencies | 🙋 **Help Wanted** | Requires running `npm outdated`, reading changelogs, and validating the app. Some risk of breakage. Suitable for someone comfortable with dependency management and testing. |
+| 013 | Add dark mode support | 🙋 **Help Wanted** | Larger styling/theming effort (CSS variables/theme context, persistence, contrast checks). Multiple files and design choices. Not a starter task. |
+| 014 | Consider adding unit tests | 🙋 **Help Wanted** | Meta task: choose tooling (Vitest/Jest/RTL), set up configs, seed initial tests. Needs repo context and testing experience. Not “good first” but great for someone championing quality. |
+| 015 | Improve mobile responsiveness | 🙋 **Help Wanted** | Requires responsive design audit, media queries, touch targets, typography. Moderate scope; approachable but not trivial. Could be split into smaller “good first” sub-issues with specific breakpoints/pages. |
+
+---
+
+### 💡 Maintainer Notes & Tips
+
+- **Good First Issue criteria**: small, low-risk, well-scoped, with clear files to touch and easy verification steps. The five marked above fit this well.
+- **Help Wanted**: use to signal you welcome external contributions on medium/large tasks that need some context or judgment. Add notes on preferred approach to reduce back-and-forth.
+- **Neither** (010): keep discussion/measurement-first tasks unlabeled to avoid premature PRs. Consider a “needs investigation” label instead.
+- **Clarify partial implementations**: For #003, validation logic already trims input. Reframe the issue toward UX feedback (error state, button disabled) to keep it meaningful.
+- **Split broad issues**: #008 (a11y) and #015 (mobile) can become a series of small targeted issues (e.g., “Add focus outlines to buttons,” “Fix checkbox keyboard nav,” “Tune layout ≤480px”).
+- **Provide acceptance criteria**: Add expected outcomes, screenshots, and test steps to each Good First Issue to streamline reviews.
+- **Tag docs/UI**: Consider adding labels like `documentation`, `ui`, `a11y`, `performance`, `testing` to improve discoverability.
+
+If you’d like, I can draft updated issue bodies with acceptance criteria and code pointers for each Good First Issue.
